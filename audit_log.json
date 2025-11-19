@@ -1,0 +1,40 @@
+[
+    {
+        "file": "Google AI Essentials.pdf",
+        "redacted_pdf": "Google AI Essentials_REDACTED.pdf",
+        "num_phi_detected": 3,
+        "phi_types": [
+            "person"
+        ],
+        "secure_redaction": false
+    },
+    {
+        "file": "Google Business Intelligence Faarooq.pdf",
+        "redacted_pdf": "Google Business Intelligence Faarooq_REDACTED.pdf",
+        "num_phi_detected": 2,
+        "phi_types": [
+            "date",
+            "person"
+        ],
+        "secure_redaction": false
+    },
+    {
+        "file": "GoogleIT_Support_Cert.pdf",
+        "redacted_pdf": "GoogleIT_Support_Cert_REDACTED.pdf",
+        "num_phi_detected": 4,
+        "phi_types": [
+            "date",
+            "person"
+        ],
+        "secure_redaction": false
+    },
+    {
+        "file": "Google_CompTIAdualcredential_Badge20250629-28-gbnzgx.pdf",
+        "redacted_pdf": "Google_CompTIAdualcredential_Badge20250629-28-gbnzgx_REDACTED.pdf",
+        "num_phi_detected": 2,
+        "phi_types": [
+            "person"
+        ],
+        "secure_redaction": false
+    }
+]

@@ -1,0 +1,22 @@
+{"timestamp": "2025-11-17T07:31:24.330076Z", "user": "SEYNOU", "event": "scan_pdf", "file": "GoogleIT_Support_Cert.pdf", "detections": 8}
+{"timestamp": "2025-11-17T07:43:03.298159Z", "user": "SEYNOU", "event": "scan_text_file", "file": "BachelorFaarooqSeynou.pdf", "detections": 1030}
+{"timestamp": "2025-11-17T07:47:48.417933Z", "user": "SEYNOU", "event": "scan_pdf", "file": "GoogleIT_Support_Cert.pdf", "detections": 8}
+{"timestamp": "2025-11-17T07:48:44.483737Z", "user": "SEYNOU", "event": "scan_pdf", "file": "BachelorFaarooqSeynou.pdf", "detections": 0}
+{"timestamp": "2025-11-17T08:02:01.716920Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\Google AI Essentials.pdf", "detections": 6}
+{"timestamp": "2025-11-17T08:02:02.655017Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\Google Business Intelligence Faarooq.pdf", "detections": 7}
+{"timestamp": "2025-11-17T08:02:03.643810Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\GoogleIT_Support_Cert.pdf", "detections": 8}
+{"timestamp": "2025-11-17T08:02:03.751843Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\Google_CompTIAdualcredential_Badge20250629-28-gbnzgx.pdf", "detections": 2}
+{"timestamp": "2025-11-19T05:52:49.219703Z", "user": "SEYNOU", "event": "scan_pdf", "file": "Fa.pdf", "detections": 106}
+{"timestamp": "2025-11-19T05:57:58.709467Z", "user": "SEYNOU", "event": "scan_pdf", "file": "FA.pdf", "detections": 106}
+{"timestamp": "2025-11-19T05:58:57.264126Z", "user": "SEYNOU", "event": "scan_pdf", "file": "Fa.pdf", "detections": 106}
+{"timestamp": "2025-11-19T06:00:21.559368Z", "user": "SEYNOU", "event": "scan_pdf", "file": "fa.pdf", "detections": 106}
+{"timestamp": "2025-11-19T06:01:39.001474Z", "user": "SEYNOU", "event": "scan_pdf", "file": "GoogleIT_Support_Cert.pdf", "detections": 6}
+{"timestamp": "2025-11-19T06:09:19.796926Z", "user": "SEYNOU", "event": "scan_pdf", "file": "fa.pdf", "detections": 106}
+{"timestamp": "2025-11-19T06:13:51.187052Z", "user": "SEYNOU", "event": "scan_pdf", "file": "GoogleIT_Support_Cert.pdf", "detections": 4}
+{"timestamp": "2025-11-19T06:14:32.367680Z", "user": "SEYNOU", "event": "scan_pdf", "file": "Fa.pdf", "detections": 42}
+{"timestamp": "2025-11-19T06:16:41.093869Z", "user": "SEYNOU", "event": "scan_pdf", "file": "fa.pdf", "detections": 42}
+{"timestamp": "2025-11-19T06:17:58.141709Z", "user": "SEYNOU", "event": "scan_pdf", "file": "GoogleIT_Support_Cert.pdf", "detections": 4}
+{"timestamp": "2025-11-19T06:19:46.374035Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\Google AI Essentials.pdf", "detections": 3}
+{"timestamp": "2025-11-19T06:19:46.455427Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\Google Business Intelligence Faarooq.pdf", "detections": 2}
+{"timestamp": "2025-11-19T06:19:46.556627Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\GoogleIT_Support_Cert.pdf", "detections": 4}
+{"timestamp": "2025-11-19T06:19:46.575715Z", "user": "SEYNOU", "event": "scan_pdf", "file": "file\\Google_CompTIAdualcredential_Badge20250629-28-gbnzgx.pdf", "detections": 2}
